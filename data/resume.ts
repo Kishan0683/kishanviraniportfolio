@@ -15,7 +15,7 @@ export const profile = {
 
 export const stats = [
   { value: 5, label: "Years Experience" },
-  { value: 4, label: "Major Platforms" },
+  { value: 10, label: "Major Platforms" },
   { value: 10, label: "Third-Party Integrations" },
 ];
 
