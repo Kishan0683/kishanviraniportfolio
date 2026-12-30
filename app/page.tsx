@@ -33,7 +33,7 @@ function SectionHead({ index, label, title, sub }: { index: string; label: strin
 const roles = ["Backend Developer", "Node.js Developer", "Laravel Developer", "API Engineer"];
 
 const marquee = [
-  "Node.js", "Express.js", "Laravel", "PHP", "CodeIgniter", "MySQL", "Redis", "Socket.IO",
+  "Node.js", "Express.js", "Laravel", "PHP", "CodeIgniter", "React.js", "Next.js", "MySQL", "PostgreSQL", "MongoDB", "Redis", "Socket.IO",
   "Agora", "AWS S3", "Firebase", "Stripe", "Razorpay", "Google Maps", "Twilio", "REST APIs",
 ];
 
@@ -50,7 +50,9 @@ const codeLines: React.ReactNode[] = [
   <>{"  "}<K k="stack" />: [</>,
   <>{"    "}<S v="Node.js" />, <S v="Express.js" />,</>,
   <>{"    "}<S v="Laravel" />, <S v="PHP" />,</>,
-  <>{"    "}<S v="MySQL" />, <S v="Redis" /></>,
+  <>{"    "}<S v="React.js" />, <S v="Next.js" />,</>,
+  <>{"    "}<S v="MySQL" />, <S v="PostgreSQL" />,</>,
+  <>{"    "}<S v="MongoDB" />, <S v="Redis" /></>,
   "  ],",
   <>{"  "}<K k="realtime" />: [<S v="Socket.IO" />, <S v="Agora" />],</>,
   <>{"  "}<K k="payments" />: [<S v="Stripe" />, <S v="Razorpay" />],</>,
@@ -86,7 +88,8 @@ export default function Home() {
               <p className="lead">
                 I build scalable backend systems and RESTful APIs with <strong>Node.js</strong>,{" "}
                 <strong>Express.js</strong>, <strong>Laravel</strong> and <strong>MySQL</strong>, covering real-time
-                features, payments and live streaming.
+                features, payments and live streaming, plus front-end work in <strong>React.js</strong> and{" "}
+                <strong>Next.js</strong>.
               </p>
               <div className="hero-cta">
                 <a href="#projects" className="btn btn-primary">View Projects</a>
@@ -217,7 +220,7 @@ export default function Home() {
               index="04"
               label="projects"
               title="Featured Projects"
-              sub="Backends I've built and contributed to across delivery, parking, healthcare and live commerce."
+              sub="Platforms I've built and contributed to across delivery, parking, healthcare, live auctions and e-commerce."
             />
             <div className="projects-grid">
               {projects.map((p) => (

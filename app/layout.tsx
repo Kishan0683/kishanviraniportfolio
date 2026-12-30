@@ -17,7 +17,7 @@ export const viewport = {
 export const metadata: Metadata = {
   title: "Kishan Virani | Senior Backend Developer",
   description:
-    "Kishan Virani — Senior Backend Developer with 5 years of experience in Node.js, Express.js, Laravel, PHP, MySQL and Redis.",
+    "Kishan Virani — Senior Backend Developer with 5 years of experience in Node.js, Express.js, Laravel, PHP, MySQL, Redis, React.js and Next.js.",
   openGraph: {
     title: "Kishan Virani | Senior Backend Developer",
     description: "Scalable backends and RESTful APIs with Node.js, Laravel, MySQL and Redis.",
